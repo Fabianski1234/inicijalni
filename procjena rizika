@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plaćanje — Procjena rizika</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="back-home" style="margin-top: 2rem;">
+    <a href="index2.html" class="btn-back">← Povratak na glavnu stranicu</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2025 Infracode Security — Sva prava pridržana.</p>
+</footer>
+
+</body>
+</html>
